@@ -1,3 +1,5 @@
+<img src="./assets/blossom.webp" width="100%" alt="Purple blossoms against a black background">
+
 **Tools I use** · Python · QML · Bash · Git · Docker · PostgreSQL
 
 ### [Omarchy Steam Wallpaper](https://github.com/userghosty/omarchy-steam-wallpaper)
