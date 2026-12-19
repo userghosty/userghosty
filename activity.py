@@ -5,15 +5,14 @@ from pathlib import Path
 calendar = json.load(sys.stdin)["data"]["user"]["contributionsCollection"]["contributionCalendar"]
 weeks = calendar["weeks"]
 width = len(weeks) * 16 + 48
-svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="192" viewBox="0 0 {width} 192">',
-       '<rect width="100%" height="100%" rx="16" fill="#0d1117"/>',
-       f'<text x="25" y="36" font-family="monospace" font-size="17" fill="#cbb6e9">{calendar["totalContributions"]} contributions · past year</text>']
+svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="140" viewBox="0 0 {width} 140">',
+       '<rect width="100%" height="100%" rx="16" fill="#0d1117"/>']
 palette = ["#211d2e", "#7140aa", "#9658dc", "#ab75ec", "#c697ff", "#f1c6ff"]
 path = []
 for i, week in enumerate(weeks):
     days = week["contributionDays"]
     for day in days[::-1] if i % 2 else days:
-        x, y = 24 + i * 16, 57 + day["weekday"] * 16
+        x, y = 24 + i * 16, 16 + day["weekday"] * 16
         color = palette[min(day["contributionCount"].bit_length(), 5)]
         path.append(f"{x},{y}")
         svg.append(f'<rect x="{x}" y="{y}" width="12" height="12" rx="3" fill="{color}"/>')
