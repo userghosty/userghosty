@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="226" viewBox="0 0 896 226">
+<rect width="896" height="226" rx="16" fill="#1e1e2e"/>
+<g font-family="monospace" font-size="20" fill="#cdd6f4">
+<text x="28" y="40"><tspan fill="#a6e3a1">userghosty@omarchy</tspan><tspan fill="#cba6f7"> ~ $ </tspan>fastfetch</text>
+<rect x="418" y="22" width="11" height="22" fill="#f5c2e7"><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1.2s" repeatCount="indefinite"/></rect>
+<path fill="#89b4fa" d="M110 65L92 103L108 115L89 109L47 200L91 179Q91 141 110 141Q129 141 129 179L173 200L146 144L126 132L143 137Z"/>
+<text x="214" y="86" fill="#f5c2e7">Hi, I'm Vadim.</text>
+<text x="214" y="119">I build tools for the Linux desktop.</text>
+<text x="214" y="152"><tspan fill="#89b4fa">Desktop   </tspan><tspan x="345">Arch Linux · Omarchy · Hyprland</tspan></text>
+<text x="214" y="185"><tspan fill="#cba6f7">Learning</tspan><tspan x="345">Python · Cybersecurity</tspan></text>
+</g></svg>
