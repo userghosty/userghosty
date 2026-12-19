@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="98" viewBox="0 0 760 98">
+<linearGradient id="bg"><stop stop-color="#231637"/><stop offset="1" stop-color="#14101e"/></linearGradient>
+<rect x="1" y="1" width="758" height="96" rx="14" fill="url(#bg)" stroke="#43295e"/>
+<g transform="translate(22 17)"><rect width="64" height="64" rx="14" fill="#362054"/><circle cx="42" cy="21" r="8" fill="#d9ff91"/><path d="M7 48L24 21L42 48" fill="#a16ae6"/><path d="M23 48L43 30L57 48" fill="#dbbaff"/></g>
+<g font-family="Arial,sans-serif"><text x="106" y="44" font-size="21" font-weight="bold" fill="#f4eaff">Omarchy Steam Wallpaper</text>
+<text x="106" y="68" font-size="15" fill="#b9adc9">Live wallpapers from Steam Workshop for your Omarchy desktop.</text></g>
+<path d="M716 56l16-16m-14 0h14v14" fill="none" stroke="#d4adff" stroke-width="2"/></svg>
