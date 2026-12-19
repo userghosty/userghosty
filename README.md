@@ -1,7 +1,3 @@
-<img src="./assets/banner.png" width="100%" alt="userghosty — a rooftop coding session at dusk">
-
-<img src="./assets/terminal.svg" width="100%" alt="Hi, I'm Vadim. I build tools for the Linux desktop on Arch Linux, Omarchy and Hyprland. I'm learning Python and cybersecurity.">
-
 **Tools I use** · Python · QML · Bash · Git · Docker · PostgreSQL
 
 ### [Omarchy Steam Wallpaper](https://github.com/userghosty/omarchy-steam-wallpaper)
